@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLAYZONE - Online Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a class="logo" href="#">🎮 PLAYZONE</a>
+    <input id="search" type="text"
+        placeholder="ค้นหาเกมที่คุณชอบ...">
+</header>
+
+<nav class="navbar">
+    <button class="category active" data-category="all">เกมทั้งหมด</button>
+    <button class="category" data-category="action">แอ็กชัน</button>
+    <button class="category" data-category="puzzle">ปริศนา</button>
+    <button class="category" data-category="casual">เกมทั่วไป</button>
+</nav>
+
+<main class="container">
+
+    <section class="welcome">
+        <h1>WELCOME TO PLAYZONE</h1>
+        <p>โลกแห่งเกมออนไลน์ สนุกได้ทุกที่ทุกเวลา</p>
+    </section>
+
+    <h2>🔥 เกมยอดนิยม</h2>
+
+    <section class="games" id="games">
+
+        <article class="game-card" data-category="casual">
+            <div class="game-image purple">🔢</div>
+            <div class="game-info">
+                <h3>เกมทายตัวเลข</h3>
+                <p>ลองทายตัวเลขให้ถูกต้อง!</p>
+                <button onclick="openGame('guess')">เล่นเกม</button>
+            </div>
+        </article>
+
+        <article class="game-card" data-category="action">
+            <div class="game-image blue">⚡</div>
+            <div class="game-info">
+                <h3>เกมคลิกให้ไว</h3>
+                <p>ทดสอบความเร็วในการคลิก</p>
+                <button onclick="openGame('click')">เล่นเกม</button>
+            </div>
+        </article>
+
+        <article class="game-card" data-category="puzzle">
+            <div class="game-image orange">🧠</div>
+            <div class="game-info">
+                <h3>เกมฝึกสมอง</h3>
+                <p>ฝึกความคิดและไหวพริบ</p>
+                <button onclick="openGame('memory')">เล่นเกม</button>
+            </div>
+        </article>
+
+    </section>
+
+    <p id="noResults" hidden>ไม่พบเกมที่ค้นหา</p>
+
+</main>
+
+<div id="gameModal" class="modal">
+    <div class="modal-content">
+        <button class="close" onclick="closeGame()">✕</button>
+        <h2 id="gameTitle">เกม</h2>
+        <div id="gameArea"></div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 PLAYZONE | เว็บไซต์เกมออนไลน์</p>
+    <p>สร้างด้วย HTML5 CSS3 และ JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
